@@ -1,0 +1,12 @@
+{
+    "name": "Curso_Node-Red_",
+    "description": "Curso node red de ingelearn realizado en el año 2026",
+    "version": "0.0.1",
+    "dependencies": {},
+    "node-red": {
+        "settings": {
+            "flowFile": "flows.json",
+            "credentialsFile": "flows_cred.json"
+        }
+    }
+}
