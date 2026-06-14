@@ -2,7 +2,11 @@
     "name": "Curso_Node-Red_",
     "description": "Curso node red de ingelearn realizado en el año 2026",
     "version": "0.0.1",
-    "dependencies": {},
+    "dependencies": {
+        "@flowfuse/node-red-dashboard": "1.30.0",
+        "node-red-contrib-modbus": "5.43.0",
+        "@flowfuse/node-red-dashboard-2-ui-led": "1.1.0"
+    },
     "node-red": {
         "settings": {
             "flowFile": "flows.json",
