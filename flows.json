@@ -789,6 +789,71 @@
         "wires": []
     },
     {
+        "id": "3ce7f442102e8bcb",
+        "type": "inject",
+        "z": "b8f6a935265222bb",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 160,
+        "y": 360,
+        "wires": [
+            [
+                "cee914812f3c0070"
+            ]
+        ]
+    },
+    {
+        "id": "cee914812f3c0070",
+        "type": "function",
+        "z": "b8f6a935265222bb",
+        "name": "function 4",
+        "func": "\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 420,
+        "y": 340,
+        "wires": [
+            [
+                "2e35201d955cd621"
+            ]
+        ]
+    },
+    {
+        "id": "2e35201d955cd621",
+        "type": "debug",
+        "z": "b8f6a935265222bb",
+        "name": "debug 15",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "false",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 640,
+        "y": 380,
+        "wires": []
+    },
+    {
         "id": "9c02acb244bf956b",
         "type": "modbus-read",
         "z": "77c34e8608cb8007",
