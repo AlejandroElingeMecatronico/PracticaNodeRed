@@ -11,7 +11,7 @@
         "id": "77c34e8608cb8007",
         "type": "tab",
         "label": "Lectura Modbus",
-        "disabled": true,
+        "disabled": false,
         "info": "",
         "env": []
     },
@@ -19,7 +19,7 @@
         "id": "519436d8b18bc912",
         "type": "tab",
         "label": "Practica CSV",
-        "disabled": true,
+        "disabled": false,
         "info": "",
         "env": []
     },
@@ -27,7 +27,7 @@
         "id": "1018fc625315bbf6",
         "type": "tab",
         "label": "Temperatura",
-        "disabled": true,
+        "disabled": false,
         "info": "",
         "env": []
     },
@@ -35,7 +35,7 @@
         "id": "a10193d8476859a9",
         "type": "tab",
         "label": "Unidad3_Ejerc1",
-        "disabled": true,
+        "disabled": false,
         "info": "",
         "env": []
     },
@@ -43,7 +43,7 @@
         "id": "bb5b11d0b8d1a937",
         "type": "tab",
         "label": "Unidad3_Ejerc2",
-        "disabled": true,
+        "disabled": false,
         "info": "",
         "env": []
     },
@@ -51,7 +51,7 @@
         "id": "4e165bf2d3412159",
         "type": "tab",
         "label": "Unidad3_Ejerc3",
-        "disabled": true,
+        "disabled": false,
         "info": "",
         "env": []
     },
